@@ -5,6 +5,7 @@ Use the files in this directory on the `docs/requirements` branch of `dee-bee/3D
 | Topic | IDs | Scope |
 | --- | --- | --- |
 | [Window management](window-management.md) | WIN | Multiple windows, movement, resizing and dynamic menus |
+| [Git branching and release workflow](git-workflow.md) | GIT | GitFlow branching and release workflow |
 | [Shared 3D environments and independent views](shared-views.md) | VIEW | Shared model state, independent cameras and automatic updates after agent edits |
 
 ## Updating the draft across chats
