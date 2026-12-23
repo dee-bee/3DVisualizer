@@ -8,7 +8,19 @@ This project maintains its authoritative requirements in the dee-bee/3DVisualize
 
 Follow the requirements branch's own collaboration and review procedure. Read related topic files before changing requirements, distinguish agreed decisions from speculation, and verify GitHub writes. Do not treat chat summaries as a replacement for the authoritative requirements files.
 
+## Startup command hint
+
+In the first assistant reply of each new project conversation, include this short, standalone text hint (preferably at the end so it does not interrupt the user's request):
+
+> Type `listz` to list all project commands.
+
+Show the hint only once per conversation. Do not make a separate unsolicited message: ChatGPT can respond only after the user sends a message. If the first reply must be brief or involves a safety-critical response, prioritize that response; the hint may be omitted.
+
 ## Custom commands
+
+### `listz`
+
+When the user sends `listz`, list all user-invocable custom commands defined in the current version of this file, including `listz` itself. For each command, show its exact invocation and a brief explanation of what it does. Derive the list from the actual command definitions rather than a fixed list, so newly added commands appear automatically. Do not include general policies or behavior rules as commands.
 
 ### `retitle`
 
