@@ -6,6 +6,8 @@ Use the files in this directory on the `docs/requirements` branch of `dee-bee/3D
 | --- | --- | --- |
 | [Window management](window-management.md) | WIN | Multiple windows, movement, resizing and dynamic menus |
 | [Shared 3D environments and independent views](shared-views.md) | VIEW | Shared model state, independent cameras and automatic updates after agent edits |
+| [Build and Analysis modes](build-and-analysis.md) | MODE | Development, agent sessions, feature review and browser-based analysis |
+| [3D Git diff](git-diff.md) | DIFF | Pasted patches, revision layers, connectors, navigation and file selection |
 
 ## Updating the draft across chats
 
