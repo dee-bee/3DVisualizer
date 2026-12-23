@@ -22,9 +22,9 @@ Show the hint only once per conversation. Do not make a separate unsolicited mes
 
 When the user sends `listz`, list all user-invocable custom commands defined in the current version of this file, including `listz` itself. For each command, show its exact invocation and a brief explanation of what it does. Derive the list from the actual command definitions rather than a fixed list, so newly added commands appear automatically. Do not include general policies or behavior rules as commands.
 
-### `retitle`
+### `retitlez`
 
-When the user sends `retitle`:
+When the user sends `retitlez`:
 
 1. Review the entire conversation context available in this thread.
 2. Identify the primary subjects, important decisions, and concrete work accomplished. Give those more weight than incidental questions.
@@ -35,9 +35,9 @@ When the user sends `retitle`:
 
 Respond with just **Suggested title:** followed by the title, unless the user asks for an explanation.
 
-### `reload-instructions`
+### `reloadz`
 
-When the user sends `reload-instructions`, retrieve this file again from `dee-bee/3DVisualizer` on `main`, and follow the refreshed instructions. Report whether the retrieval succeeded, including the branch and commit or file revision if available. If it cannot be retrieved, report the failure rather than claiming a refresh.
+When the user sends `reloadz`, retrieve this file again from `dee-bee/3DVisualizer` on `main`, and follow the refreshed instructions. Report whether the retrieval succeeded, including the branch and commit or file revision if available. If it cannot be retrieved, report the failure rather than claiming a refresh.
 
 ## Scope
 
